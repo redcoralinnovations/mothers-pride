@@ -1,0 +1,79 @@
+{
+  "status": "draft_pending_client_approval",
+  "currency": "INR",
+  "acceptOrders": false,
+  "note": "Historical price values are preview reference only. Set verified pricePaise and orderable only after client approval. Descriptions and content fields intentionally left blank; do not invent missing facts.",
+  "products": [
+    {
+      "id": "health-mix",
+      "slug": "health-mix",
+      "name": "Health Mix",
+      "category": "food",
+      "image": "src/assets/products/health-mix.webp",
+      "imageStatus": "original_client_photo",
+      "imageAlt": "Blue and yellow Health Mix carton",
+      "description": null,
+      "content": {},
+      "variants": [
+        {"id": "health-mix-500g", "label": "500 g", "weightGrams": 500, "legacyPricePaise": 25000, "pricePaise": null, "orderable": false},
+        {"id": "health-mix-1kg", "label": "1 kg", "weightGrams": 1000, "legacyPricePaise": 47400, "pricePaise": null, "orderable": false}
+      ]
+    },
+    {
+      "id": "sprouted-ragi-powder",
+      "slug": "sprouted-ragi-powder",
+      "name": "Sprouted Ragi Powder",
+      "category": "food",
+      "image": "src/assets/products/sprouted-ragi-powder.webp",
+      "imageStatus": "provisional_ai_enhancement",
+      "imageAlt": "Sprouted Ragi Powder pouch",
+      "description": null,
+      "content": {},
+      "variants": [
+        {"id": "sprouted-ragi-powder-500g", "label": "500 g", "weightGrams": 500, "legacyPricePaise": 39000, "pricePaise": null, "orderable": false}
+      ]
+    },
+    {
+      "id": "banana-powder",
+      "slug": "banana-powder",
+      "name": "Banana Powder",
+      "category": "food",
+      "image": "src/assets/products/dried-banana-powder.webp",
+      "imageStatus": "provisional_ai_enhancement",
+      "imageAlt": "Banana Powder pouch",
+      "description": null,
+      "content": {},
+      "variants": [
+        {"id": "banana-powder-500g", "label": "500 g", "weightGrams": 500, "legacyPricePaise": 45000, "pricePaise": null, "orderable": false}
+      ]
+    },
+    {
+      "id": "herbs-bath-powder",
+      "slug": "herbs-bath-powder",
+      "name": "25 Herbs Bath Powder",
+      "category": "personal-care",
+      "image": "src/assets/products/herbs-bath-powder.webp",
+      "imageStatus": "provisional_ai_enhancement",
+      "imageAlt": "Pale green Herbs Bath Powder jar",
+      "description": null,
+      "content": {},
+      "variants": [
+        {"id": "herbs-bath-powder-200g", "label": "200 g", "weightGrams": 200, "legacyPricePaise": 25000, "pricePaise": null, "orderable": false}
+      ]
+    },
+    {
+      "id": "avarampoo-tea-powder",
+      "slug": "avarampoo-tea-powder",
+      "name": "Avarampoo Tea Powder",
+      "category": "food",
+      "image": "src/assets/products/avarampoo-tea-powder.webp",
+      "imageStatus": "provisional_ai_enhancement",
+      "imageAlt": "Green-label Avarampoo Tea Powder jar",
+      "description": null,
+      "content": {},
+      "variants": [
+        {"id": "avarampoo-tea-powder-140g", "label": "140 g", "weightGrams": 140, "legacyPricePaise": 15000, "pricePaise": null, "orderable": false}
+      ]
+    }
+  ]
+}
